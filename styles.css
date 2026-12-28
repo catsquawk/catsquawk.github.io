@@ -34,7 +34,7 @@
 /* vanilla */
 
 body {
-	padding: 1em;
+	padding-top: 1rem;
     font-family: 'stix', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
 	margin: auto;
 	max-width: 38rem;
@@ -46,7 +46,7 @@ a:link, a:visited {
 }
 
 pre {
-    padding: 1em;
+    padding: 1rem;
     background-color: #eee;
 }
 
@@ -65,7 +65,7 @@ th {
 
 td,
 th {
-    padding: .5em;
+    padding: .5rem;
     border: 1px solid #eee;
 }
 
@@ -125,7 +125,7 @@ th {
 }
 
 .twt {
-	margin-bottom: 0.7em;
+	margin-bottom: 0.7rem;
 	border: 1px dotted;
 	padding: 0.5rem 0.75rem;
 }
@@ -136,7 +136,7 @@ margin-bottom: 0.2rem !important;
 .post {
 	border: 1px solid;
 	padding: 0;
-	margin-bottom: 0.7em;
+	margin-bottom: 0.7rem;
     display: flex;
 }
 .post img {
@@ -145,14 +145,14 @@ margin-bottom: 0.2rem !important;
     flex-shrink: 0;
 }
 .post a { 
-	font-size: 1.2em;
+	font-size: 1.3rem;
     display:  inline-block;
-	padding-left: 0.6em;
-    transform: translate(0em, 1.175em);
+	padding-left: 1rem;
+    transform: translate(0rem, 1.7rem);
 }
 
 h4 { 
-	margin-bottom: 0.9em; 
+	margin-bottom: 0.9rem; 
 }
 h1, h2, h3, h4 { 
 font-family: 'libertinus' !important; 
