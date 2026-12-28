@@ -1,25 +1,49 @@
-@import url('https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&display=swap');
-body, td {
-    font-family: "STIX Two Text", Times, serif;
-    font-size: 1.13rem;
-    max-width: 33em;
-    margin: auto;
-    padding-top: 3rem;
-    padding-bottom: 1rem;
-    padding-left: 1.5rem;
-    padding-right: 1.5rem;
-	line-height: 1.4;
+/* fonts */
+
+@font-face {
+  font-family: stix; /* set name */
+  src: url(./fonts/STIXTwoText-Regular.ttf);
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: stix; /* set name */
+  src: url(./fonts/STIXTwoText-Bold.ttf);
+  font-weight: bold;
+  font-style: normal;
+}
+@font-face {
+  font-family: stix; /* set name */
+  src: url(./fonts/STIXTwoText-Italic.ttf);
+  font-weight: normal;
+  font-style: italic;
+}
+@font-face {
+  font-family: stix; /* set name */
+  src: url(./fonts/STIXTwoText-BoldItalic.ttf);
+  font-weight: bold;
+  font-style: italic;
+}
+@font-face {
+  font-family: libertinus; /* set name */
+  src: url(./fonts/libertinusmono.otf);
+  font-weight: normal;
+  font-style: normal;
 }
 
-a { text-decoration: initial; 
-border-bottom-color: blue;
-border-bottom: thin dotted; }
+/* vanilla */
 
-pre, code, kbd {
-    font-family: monospace;
+body {
+	padding-top: 1em;
+    font-family: 'stix', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+	margin: auto;
+	max-width: 38rem;
+	font-size: 1.125rem;
 }
-
-code { border: 1px solid; font-size: 0.95rem; padding: 0.15rem; }
+p {     font-family: 'stix', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol"; }
+a:link, a:visited {
+        color: #0000EE;
+}
 
 pre {
     padding: 1em;
@@ -65,12 +89,8 @@ th {
         color: #e8e6e3;
     }
 
-    a:link {
+    a:link, a:visited {
         color: #3391ff;
-    }
-
-    a:visited {
-        color: #ba55d3;
     }
     
     pre {
@@ -90,3 +110,51 @@ th {
         background-color: #222;
     }
 }
+/* custom */
+
+@media (prefers-color-scheme: dark) {
+.logo {
+	filter: invert(50%) sepia(46%) saturate(3434%) hue-rotate(194deg) brightness(100%) contrast(102%) !important;
+}
+}
+
+.logo {
+	display: block;
+	margin: auto;
+	filter: invert(13%) sepia(100%) saturate(4669%) hue-rotate(244deg) brightness(79%) contrast(151%);
+}
+
+.twt {
+	margin-bottom: 0.7em;
+	border: 1px dotted;
+	padding: 0.5rem 0.75rem;
+}
+.twt p { 
+margin-top: 0.9rem !important; 
+margin-bottom: 0.2rem !important; 
+} 
+.post {
+	border: 1px solid;
+	padding: 0;
+	margin-bottom: 0.7em;
+    display: flex;
+}
+.post img {
+	padding: 0;
+	margin: 0;
+    flex-shrink: 0;
+}
+.post a { 
+	font-size: 1.2em;
+    display:  inline-block;
+	padding-left: 0.6em;
+    transform: translate(0em, 1.175em);
+}
+
+h4 { 
+	margin-bottom: 0.9em; 
+}
+h1, h2, h3, h4 { 
+font-family: 'libertinus' !important; 
+}
+h1, h2 { text-align: center; }
