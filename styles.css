@@ -114,6 +114,7 @@ th {
 
 .logo {
 	display: block;
+	min-width: 50%;
 	margin: auto;
 	filter: invert(13%) sepia(100%) saturate(4669%) hue-rotate(244deg) brightness(79%) contrast(151%);
 }
@@ -130,7 +131,7 @@ margin-bottom: 0.2rem !important;
 } 
 .post {
 	background-color: #F7F6F5;
-	border: 2px solid #A49B93;
+	border: 1.5px solid #A49B93;
 	border-radius: 3px;
 	overflow: hidden;
 	padding: 0;
