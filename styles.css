@@ -34,11 +34,11 @@
 /* vanilla */
 
 body {
-	padding: 1rem;
+	padding: 1.5rem;
     font-family: 'stix', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
 	margin: auto;
 	max-width: 38rem;
-	font-size: 1.125rem;
+	font-size: 1.15rem;
 }
 p {     font-family: 'stix', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol"; }
 a:link, a:visited {
