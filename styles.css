@@ -112,6 +112,12 @@ th {
 }
 /* custom */
 
+blockquote {
+	border-left: 2px solid;
+	padding-left: 1rem;
+	margin-left: 2.2rem;
+}
+
 .logo {
 	display: block;
 	min-width: 50%;
